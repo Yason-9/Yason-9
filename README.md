@@ -1,16 +1,21 @@
-## Hi there 👋
+# Jason You
 
-<!--
-**Yason-9/Yason-9** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Engineering Science, Machine Intelligence · University of Toronto (May 2027)
 
-Here are some ideas to get you started:
+[email](mailto:jasonw.you@mail.utoronto.ca) · [github](https://github.com/Yason-9?tab=repositories)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Hi, I'm Jason, a final-year Engineering Science (Machine Intelligence) student at the University of Toronto.
+
+I'm writing my thesis on interpretable NLP: fine-tuning language models on Reddit posts, then opening them up to see what drives their predictions. Previously I did firmware regression @ Qualcomm, validation @ Alphawave Semi, cardiac data research @ Mount Sinai Hospital, and computer vision @ Lin Lab. I also race road bikes.
+
+## Projects
+
+**[Anxiety and ADHD comorbidity](https://github.com/Yason-9/jason)**: Thesis. Qwen3.5-2B + LoRA, interpreted with sparse autoencoders (in progress).
+
+**[Runner Recommender](https://github.com/Yason-9/runner-recommender)**: Running coach on a local Qwen3.5-4B. 83% intent accuracy vs 69% for a rules baseline (team project).
+
+**[Bluff Bot](https://github.com/alecyu123/bluff-bot)**: LSTM-VAE DQN agents for a custom bluffing card game (team project).
+
+**[Zebrafish tracking](https://github.com/Yason-9/2023_zfish_research)**: DeepLabCut + ResNet-152 pose tracking, about 2 px test error.
+
+**[House prices](https://github.com/Yason-9/kggle_house_prices)**: Kaggle regression comparing linear models, SVR, random forest and XGBoost.
