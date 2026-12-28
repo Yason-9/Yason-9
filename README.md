@@ -6,7 +6,7 @@ Engineering Science, Machine Intelligence · University of Toronto (May 2027)
 
 Hi, I'm Jason, a final-year Engineering Science (Machine Intelligence) student at the University of Toronto.
 
-I'm writing my thesis on interpretable NLP: fine-tuning language models on Reddit posts, then opening them up to see what drives their predictions. Previously I did firmware regression @ Qualcomm, validation @ Alphawave Semi, cardiac data research @ Mount Sinai Hospital, and computer vision @ Lin Lab. I also race road bikes.
+I'm writing my thesis on interpretable NLP: fine-tuning language models on Reddit posts, then using interpretability tools like Qwen-Scope to truly understand its reasoning. Previously I did firmware regression @ Qualcomm, validation @ Alphawave Semi, cardiac data research @ Mount Sinai Hospital, and computer vision @ Lin Lab. Elite road cyclist on the side, 1st @ TDVI 2026 C/D division, 8th @ Kingston 2026 Elite Road Race, Top 60 @ Canadian National Road Race 2026
 
 ## Projects
 
