@@ -10,7 +10,7 @@ I'm writing my thesis on interpretable NLP: fine-tuning language models on Reddi
 
 ## Projects
 
-**[Anxiety and ADHD comorbidity](https://github.com/Yason-9/jason)**: Thesis. Qwen3.5-2B + LoRA, interpreted with sparse autoencoders (in progress).
+**[Anxiety and ADHD comorbidity](https://github.com/Yason-9/Qwen_Interpretability_Analysis)**: Thesis. Qwen3.5-2B + LoRA, interpreted with sparse autoencoders (in progress).
 
 **[Runner Recommender](https://github.com/Yason-9/runner-recommender)**: Running coach on a local Qwen3.5-4B. 83% intent accuracy vs 69% for a rules baseline (team project).
 
